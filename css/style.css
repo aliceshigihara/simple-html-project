@@ -1,0 +1,46 @@
+body {
+    font-family: "JetBrains Mono";
+    margin-left: 10%;
+    margin-top: 10%;
+    overflow: hidden;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+.first-title {
+    font-size: 25px;
+    color: rgb(117, 176, 27);
+    width: 400px;
+    height: auto;
+    display: block;
+    user-select: none;
+    text-decoration:underline;
+}
+
+.text-1 {
+    margin-top: 20px;
+}
+
+a {
+    color: rgb(122, 157, 70);
+}
+
+.underline {
+  text-decoration: underline;
+}
+
+.education-title {
+    font-size: 17px;
+    text-decoration: underline;
+    color: rgb(128, 188, 50);
+}
+
+footer {
+    font-size: 10px;
+    display: flex;
+    margin-top: 18%;
+    margin-left: 35%;
+}
